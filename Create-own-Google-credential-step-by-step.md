@@ -13,7 +13,7 @@ If this is your first time accessing this site with your account, you need to ag
 ![](https://image.prntscr.com/image/gl_BtAsETX2mZ4BvxFnUeg.png)
 ### 7. Configure consent screen
 ![](https://image.prntscr.com/image/o-mVf-54QyejEAkeo7Ndng.png)
-### 8. Type your Application name then click _Save_
+### 8. Type your _Application name_ then click _Save_
 ![](https://image.prntscr.com/image/bGF9ecXfRpi9RHiMa_n8ig.png)
 ### 9. Click to _Create credentials_ then choose _OAuth client ID_
 ![](https://image.prntscr.com/image/bd7sSoGGSnqye_yRr7-nPw.png)
