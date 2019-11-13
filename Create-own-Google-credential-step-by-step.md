@@ -16,7 +16,7 @@ If this is your first time accessing this site with your account, you need to ag
 ### 8. Type your Application name then click Save
 ![](https://image.prntscr.com/image/bGF9ecXfRpi9RHiMa_n8ig.png)
 ### 9. Click to Create credentials then choose OAuth client ID
-https://image.prntscr.com/image/bd7sSoGGSnqye_yRr7-nPw.png
+![](https://image.prntscr.com/image/bd7sSoGGSnqye_yRr7-nPw.png)
 ### 10. Choose Other, fill name then click Create
 ![](https://image.prntscr.com/image/VQLqPV0PT0_kWMj4Irxt5A.png)
 ### 11. Successful! You will get client ID & client secret of your Google account:
