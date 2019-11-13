@@ -17,7 +17,7 @@ If this is your first time accessing this site with your account, you need to ag
 ![](https://image.prntscr.com/image/bGF9ecXfRpi9RHiMa_n8ig.png)
 ### 9. Click to _Create credentials_ then choose _OAuth client ID_
 ![](https://image.prntscr.com/image/bd7sSoGGSnqye_yRr7-nPw.png)
-### 10. Choose _Other_, fill _Name _then click _Create_
+### 10. Choose _Other_, fill _Name_ then click _Create_
 ![](https://image.prntscr.com/image/VQLqPV0PT0_kWMj4Irxt5A.png)
 ### 11. Successful! You will get **client ID** & **client secret** of your Google account:
 ![](https://image.prntscr.com/image/UEZEfVTkT9iGn6jQFKGd4g.png)
