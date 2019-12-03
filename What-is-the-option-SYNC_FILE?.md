@@ -3,5 +3,8 @@
 Read more https://github.com/mbrother2/backuptogoogle/wiki/What-is-the-option-SYNC_FILE%3F"
  Do you want only sync file(default no)(y/n): 
 ```
-- If you choose `y`, it means you only want to SYNC from your backup directory on your server to Google Drive. It is fast but only 1 backup exists on Google Drive. REMEMBER it will be delete extraneous remote files( on Google Drive) which do not exist on your server to be sure your backup directory and your Google Drive are same.
 - If you choose `n`, it means you want to UPLOAD backup directory on your server to Google Drive. It is slower but can keep many backups exist on Google Drive.
+- If you choose `y`, it means you only want to SYNC from your backup directory on your server to Google Drive. It is fast but only 1 backup exists on Google Drive.
+### REMEMBER
+- If you delete file or directory on your server, when cron_backup.bash run SYNC data, it will be delete these files or directoies to be sure data on backup directory on your server and Google Drive are same.
+- If you create file or directory manualy on Google Drive,  when cron_backup.bash run SYNC data, it will NOT delete these files or directoies.
