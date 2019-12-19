@@ -9,4 +9,4 @@ Read more https://github.com/mbrother2/backuptogoogle/wiki/What-is-the-option-SY
 - If you delete file or directory on your server, when cron_backup.bash run SYNC data, it will DELETE these files or directories to be sure data on backup directory on your server and Google Drive are same.
 - If you create file or directory manualy on Google Drive, when cron_backup.bash run SYNC data, it will NOT delete these files or directoies.
 - If you delele file or directory manualy on Google Drive, when cron_backup.bash run SYNC data, it will NOT upload these files or directoies again.
-- If you use butdr.bash (with rclone), when when cron_backup.bash run SYNC data, it will delete files and directories on Cloud if they do not exist on your local server.
+- If you use [butdr.bash](https://github.com/mbrother2/butdr) (with rclone), when when cron_backup.bash run SYNC data, it will delete files and directories on Cloud if they do not exist on your local server.
